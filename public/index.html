@@ -7,8 +7,10 @@
   <meta name="description" content="Calico helps local businesses grow their customer base with specific, measurable, realistic goals and a rapid growth plan you can run every week.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/index.js"></script>
 </head>
 <body>
   <header class="site-header site-header--home">
@@ -22,33 +24,37 @@
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="https://app.calicomedia.co/login">Log in</a></li>
-          
-          <button class="btn__menu">
+        </ul>
+<a class="btn" href="contact.html">Book a demo</a>
+
+<button class="btn__menu" onclick="openMenu()">
             <i class="fa-solid fa-bars"></i>
           </button>
-
-          <li><a class="btn" href="contact.html">Book a demo</a></li>
-        </ul>
-
         <div class="menu__backdrop">
-          <button class="btn__menu btn__menu--close">
+          <button class="btn__menu" onclick="closeMenu()">
+            <i class="fas fa-times"></i>
           </button>
           <ul class="menu__links">
             <li class="menu__list">
-              <a class="menu__link" href="/">Features</a></li>
+              <a href="features.html" class="menu__link" onclick="closeMenu()">Features</a>
+            </li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Pricing</a></li>
+              <a href="pricing.html" class="menu__link" onclick="closeMenu()">Pricing</a>
+            </li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Playbook</a></li>
+              <a href="#playbook" class="menu__link" onclick="closeMenu()">Growth playbook</a>
+            </li>
             <li class="menu__list">
-              <a class="menu__link" href="/">About</a></li>
+              <a href="about.html" class="menu__link" onclick="closeMenu()">About</a>
+            </li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Contact</a></li>
+              <a href="contact.html" class="menu__link" onclick="closeMenu()">Contact</a>
+            </li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Log in</a></li>
+              <a href="https://app.calicomedia.co/login" class="menu__link" onclick="closeMenu()">Log in</a>
+            </li>
           </ul>
         </div>
-
       </nav>
     </div>
   </header>
