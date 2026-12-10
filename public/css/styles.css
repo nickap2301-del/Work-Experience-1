@@ -1,11 +1,4 @@
 /* Calico Media marketing site */
-html,
-body {
-  overflow-x: hidden;
-  width: 100%;
-}
-
-
 :root {
   --ink: #1f1a17;
   --ink-soft: #5b524c;
@@ -101,7 +94,7 @@ img {
 
 .lead {
   font-size: 20px;
-  color: var(--ink-soft);
+  color: var(--white);
   max-width: 640px;
 }
 
@@ -228,11 +221,12 @@ img {
   z-index: 100;
   display: flex;
   align-items: center;
+  transform: translate(-100%);
   justify-content: center;
   visibility: hidden;
   transition: all 300ms ease;
   opacity: 0;
-  transform: translate(100%);
+  
 }
 
 .menu--open {
@@ -315,29 +309,7 @@ img {
 
 .site-header--home .nav-links {
   flex-wrap: nowrap;
-  gap: 0;
 }
-
-.site-header--home .nav-links li {
-  min-width: 0;
-}
-
-.site-header--home .nav-links a {
-  display: block;
-  padding: 0 14px;
-  white-space: nowrap;
-}
-
-.site-header--home .nav-links li:last-child {
-  flex-shrink: 0;
-}
-
-.site-header--home .nav-links .btn {
-  margin-left: 12px;
-  padding: 10px 20px;
-}
-
-/* Home hero */
 
 .hero {
   background: var(--ink);
@@ -351,26 +323,6 @@ img {
   gap: 56px;
 }
 
-.hero-text {
-  flex: 1;
-}
-
-.hero-text .lead {
-  color: #d9cfc5;
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 32px;
-}
-
-.hero-media {
-  width: 100%;
-  max-width: 600px;
-  flex-shrink: 1;
-}
 
 .hero-image {
   width: 100%;
@@ -379,6 +331,8 @@ img {
   border-radius: var(--radius);
   display: block;
 }
+
+
 
 /* Trust strip */
 
@@ -866,6 +820,9 @@ img {
     display: flex;
     gap: 2rem;
   }
+.hero-inner {
+  flex-direction: column;
+}
 }
 
 @media (max-width: 983px) {
@@ -873,7 +830,7 @@ img {
     display: none;
   }
 
-  .menu-toggle {
+  .btn__menu {
     display: block;
   }
 
@@ -890,6 +847,19 @@ img {
     padding: 0.5rem 1rem;
     font-size: 0.85rem;
   }
+
+.hero-inner {
+  flex-direction: column;
+}
+
+.hero-media {
+  width: 100%;
+  max-width: 600px;
+}
+
+.playbook-grid {
+  grid-template-columns: 1fr;
+}
 
   h1 {
     font-size: 40px;
