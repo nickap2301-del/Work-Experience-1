@@ -23,32 +23,32 @@
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="https://app.calicomedia.co/login">Log in</a></li>
-          
-          
-
-          <li><a class="btn" href="contact.html">Book a demo</a></li>
+        
         </ul>
-        <button class="btn__menu">
+          <a class="btn" href="contact.html">Book a demo</a>
+        <button class="btn__menu" onclick="openMenu()">
             <i class="fa-solid fa-bars"></i>
           </button>
 
         <div class="menu__backdrop">
-          <button class="btn__menu btn__menu--close">
+          <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+            <i class="fa-solid fa-xmark"></i>
           </button>
           <ul class="menu__links">
             <li class="menu__list">
-              <a class="menu__link" href="/">Features</a></li>
+              <a class="menu__link" href="features.html">Features</a></li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Pricing</a></li>
+              <a class="menu__link" href="pricing.html">Pricing</a></li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Playbook</a></li>
+              <a class="menu__link" href="#playbook">Playbook</a></li>
             <li class="menu__list">
-              <a class="menu__link" href="/">About</a></li>
+              <a class="menu__link" href="about.html">About</a></li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Contact</a></li>
+              <a class="menu__link" href="contact.html">Contact</a></li>
             <li class="menu__list">
-              <a class="menu__link" href="/">Log in</a></li>
+              <a class="menu__link" href="https://app.calicomedia.co/login">Log in</a></li>
           </ul>
+          <a class="btn" href="contact.html">Book a demo</a>
         </div>
 
       </nav>
@@ -214,5 +214,14 @@
       </div>
     </div>
   </footer>
+  <script>
+  function openMenu() {
+    document.body.classList.add("menu--open");
+  }
+
+  function closeMenu() {
+    document.body.classList.remove("menu--open");
+  }
+</script>
 </body>
 </html>
