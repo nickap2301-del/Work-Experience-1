@@ -820,13 +820,20 @@ img {
   }
 }
 
-@media (max-width: 983px) {
+@media (max-width: 768px) {
   .nav-links {
-    display: black;
+    display: flex;
   }
 
   .btn__menu {
-    display: none;
+    display: block;
+  }
+
+  .menu__backdrop {
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 24px;
   }
 
   .cta-button {
@@ -834,12 +841,12 @@ img {
   }
 
   .nav-links {
-    gap: 1rem;
+    display: none;
   }
 
   .cta-button {
     padding: 0.5rem 1rem;
-    font-size: 0.85rem;
+    
   }
 
   .hero-inner {
@@ -931,9 +938,8 @@ img {
     top: 0;
     left: 0;
     transform: none;
-    height: auto;
     width: 100%;
-    flex-direction: column-reverse;
+    
   }
 
   h1 {
