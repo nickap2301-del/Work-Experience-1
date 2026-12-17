@@ -821,55 +821,60 @@ img {
 }
 
 @media (max-width: 768px) {
+  .site-header .container {
+    gap: 30px;
+    padding-right: 80px;
+  }
   .nav-links {
     display: flex;
   }
-
   .btn__menu {
     display: block;
   }
-
   .menu__backdrop {
-flex-direction: column;
-align-items: center;
-justify-content: center;
-gap: 24px;
-  }
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
+.menu__links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 16px;
+}
+
+.menu__list {padding: 0;}
   .cta-button {
     display: none; /* or move into mobile menu */
   }
-
   .nav-links {
     display: none;
   }
-
   .cta-button {
     padding: 0.5rem 1rem;
-    
   }
-
   .hero-inner {
     flex-direction: column;
   }
-
   .hero-media {
     width: 100%;
     max-width: 600px;
   }
-
   .playbook-grid {
     grid-template-columns: 1fr;
   }
-
   h1 {
     font-size: 40px;
   }
-
   h2 {
     font-size: 30px;
   }
-
   .section {
     padding: 64px 0;
   }
@@ -879,11 +884,9 @@ gap: 24px;
     gap: 32px;
     margin-bottom: 64px;
   }
-
   .feature-row--reverse .feature-media {
     order: 0;
   }
-
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -902,7 +905,6 @@ gap: 24px;
   .site-header .container {
     gap: 24px;
     padding-right: 68px;
-    
   }
 
   .site-header nav {
@@ -939,7 +941,6 @@ gap: 24px;
     left: 0;
     transform: none;
     width: 100%;
-    
   }
 
   h1 {
