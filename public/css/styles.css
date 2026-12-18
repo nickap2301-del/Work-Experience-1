@@ -311,13 +311,7 @@ img {
 .site-header--home .nav-links li {
   min-width: 0;
 }
-/*
-.site-header--home .nav-links a {
-  display:block;
-  padding: 0 14px;
-  white-space: nowrap;
-}
-*/
+
 .site-header--home .nav-links li:last-child {
 flex-shrink: 0;
 }
@@ -880,7 +874,7 @@ flex-shrink: 0;
     padding-right: 80px;
   }
   .nav-links {
-    display: flex;
+    display: none;
   }
   .btn__menu {
     display: block;
