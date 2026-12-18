@@ -997,3 +997,33 @@ img {
     margin-bottom: 48px;
   }
 }
+
+
+.menu__backdrop > .btn {
+    align-self: center;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .site-header--home .container {
+    justify-content: space-between;
+    padding-right: 16px;
+  }
+  .site-header--home nav > .btn {
+    display: block;
+    display: none;
+    position: static;
+    margin: 0;
+    flex-shrink: 0;
+    color: #e2672f;
+  }
+  .hero-text {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .site-header--home nav > .btn__menu {
+    position: static;
+    margin: 0;
+  }
+}
