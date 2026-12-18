@@ -308,6 +308,27 @@ img {
 .site-header--home .nav-links {
   flex-wrap: nowrap;
 }
+.site-header--home .nav-links li {
+  min-width: 0;
+}
+/*
+.site-header--home .nav-links a {
+  display:block;
+  padding: 0 14px;
+  white-space: nowrap;
+}
+*/
+.site-header--home .nav-links li:last-child {
+flex-shrink: 0;
+}
+
+.site-header--home.nav-links .btn {
+  margin-left: 12px;
+  padding: 10px 20px;
+}
+
+
+/* HOME hero */
 
 .hero {
   background: var(--ink);
@@ -319,6 +340,26 @@ img {
   display: flex;
   align-items: center;
   gap: 56px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text .lead {
+  color: #d9cfc5;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.hero-media {
+  width: 600px;
+  flex-shrink: 0;
 }
 
 .hero-image {
@@ -806,10 +847,23 @@ img {
 }
 
 @media (max-width: 1200px) {
+   .menu__backdrop {
+    position: fixed;
+    inset: 0;
+    height: 100vh;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .menu__links {
+    list-style: none;
+    padding: 0;
+  }
   .cta-button {
     width: 120px;
     height: 120px;
     font-size: 1.5rem;
+    
   }
   .nav-links {
     display: flex;
@@ -836,7 +890,6 @@ img {
     inset: 0;
     width: 100%;
     height: 100vh;
-
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -860,7 +913,7 @@ img {
     padding: 0.5rem 1rem;
   }
   .hero-inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
   }
   .hero-media {
     width: 100%;
@@ -997,14 +1050,46 @@ img {
     margin-bottom: 48px;
   }
 }
-
-
 .menu__backdrop > .btn {
     align-self: center;
   margin: 0 auto;
 }
 
+@media (max-width: 1024px) {
+
+   .site-header--home .container {
+    justify-content: space-between;
+    padding-right: 16px;
+  }
+
+  .site-header--home nav > .btn {
+    display: block;
+    display: none;
+    position: static;
+    margin: 0;
+    flex-shrink: 0;
+    color: #e2672f;
+  }
+
+  .hero-text {
+    min-width: 0;
+    width: 100%;
+  }
+  .site-header--home .nav-links {
+    display: none;
+  }
+  .site-header--home .btn__menu {
+    display: block;
+  }
+   .site-header--home nav > .btn__menu {
+    position: static;
+    margin: 0;
+  }
+
+}
+
 @media (max-width: 768px) {
+  
   .site-header--home .container {
     justify-content: space-between;
     padding-right: 16px;
